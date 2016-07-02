@@ -13,3 +13,8 @@ There are some benefits of separating Proxy and Viewer into different process.
 
 ## Overview:
 
+We use the pub/sub pattern of zmq to communicate between proxy and viewer process. The following figure shows an overview of the design.
+
+![ArchitectureOverview](http://i.imgur.com/IEPRZSG.jpg)
+
+Once the proxy process has collected the request and response pair, it will publish the session information to the viewers. The data format will be discussed in [Viewer Channel and Data Format](https://github.com/mike820324/microProxy/wiki/Viewer-Channel-and-Data-Format).
