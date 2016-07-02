@@ -1,5 +1,5 @@
 ## Introduction:
-In microProxy, **Proxy** and **Viewer**(Perhaps Plugin system in the future) are separated into different process and using [pyzmq](https://github.com/zeromq/pyzmq) to communicate with process.
+In microProxy, **Proxy** and **Viewer**(Perhaps Plugin system in the future) are separated into different process and using [pyzmq](https://github.com/zeromq/pyzmq) to communicate between process.
 
 There are some benefits of separating Proxy and Viewer into different process. 
 
