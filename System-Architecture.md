@@ -1,4 +1,4 @@
-## System Architecture:
+## Introduction:
 In microProxy, **Proxy** and **Viewer**(Perhaps Plugin system in the future) are separated into different process and using [pyzmq](https://github.com/zeromq/pyzmq) to communicate with process.
 
 There are some benefits of separating Proxy and Viewer into different process. 
@@ -11,4 +11,5 @@ There are some benefits of separating Proxy and Viewer into different process.
 
 - **Flexible Viewer Connection**: Since we use the pub/sub pattern of zmq, it is possible to connect multiple viewer into the same proxy server. Moreover, we can open a viewer in another machine and connect to the proxy viewer channel. (Thanks to zmq)
 
+## Overview:
 
