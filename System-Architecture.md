@@ -9,8 +9,7 @@ There are some benefits of separating Proxy and Viewer into different process.
 
 - **Flexible UI Implementation**: It will be much more flexible to implement another viewer. Just follow the ```ViewContext``` format and with zmq, you can basically implement Viewer in different ui library and even more, different language. checkout the simple example in https://github.com/mike820324/microProxy-gui.
 
-- **Flexible Viewer Connection**: Since we use the pub/sub pattern of zmq, it is possible to connect multiple viewer into the same proxy server. Moreover, we can open a viewer in another machine and connect to the proxy viewer channel. (Thanks to zmq)
-
+- **Flexible Viewer Connection**: Thanks to zmq, it is possible to connect multiple viewer into the same proxy server. Moreover, it is also possible to connect a viewer to proxy server even they are not in the same machine.
 ## Overview:
 
 We use the pub/sub pattern of zmq to communicate between proxy and viewer process. The following figure shows an overview of the design.
