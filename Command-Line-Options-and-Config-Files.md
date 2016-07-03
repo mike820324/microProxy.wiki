@@ -5,9 +5,9 @@ This wiki will introduce the command line options and config file so that you ca
 
 There are three sub-services in the main binary which are
 
-- proxy: Enable the proxy server.
-- tui-viewer: Open the tui viewer to view the http traffic.
-- console-viewer: the console viewer to view the http traffic.
+- **proxy**: Enable the proxy server.
+- **tui-viewer**: Open the tui viewer to view the http traffic.
+- **console-viewer**: the console viewer to view the http traffic.
 
 Each sub-service has the following options.
 
